@@ -1,0 +1,19 @@
+`docker-compose up` で発生
+```
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "docker-compose", line 3, in <module>
+  File "compose\cli\main.py", line 81, in main
+  File "compose\cli\main.py", line 200, in perform_command
+  File "compose\cli\command.py", line 60, in project_from_options
+  File "compose\cli\command.py", line 152, in get_project
+  File "compose\cli\docker_client.py", line 41, in get_client
+  File "compose\cli\docker_client.py", line 170, in docker_client
+  File "docker\api\client.py", line 197, in __init__
+  File "docker\api\client.py", line 221, in _retrieve_server_version
+docker.errors.DockerException: Error while fetching server API version: (2, 'CreateFile', '指定されたファイルが 
+見つかりません。')
+[6616] Failed to execute script docker-compose
+```
+Docker for Windowsの再起動（Dockerが立ち上がっていない）
